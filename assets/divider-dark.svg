@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="36" viewBox="0 0 900 36">
+  <defs>
+    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3F3F48" stop-opacity="0"/>
+      <stop offset="16%" stop-color="#3F3F48" stop-opacity="0.7"/>
+      <stop offset="38%" stop-color="#FF2E93"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="62%" stop-color="#F472B6"/>
+      <stop offset="84%" stop-color="#3F3F48" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#3F3F48" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Floating Transparent Frutiger Metro Sweep -->
+  <path d="M 24,18 Q 225,11 450,18 T 876,18" fill="none" stroke="url(#divLine)" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- Left Micro Accent -->
+  <path d="M 22,12.0 Q 23.3,16.7 28.0,18 Q 23.3,19.3 22,24.0 Q 20.7,19.3 16.0,18 Q 20.7,16.7 22,12.0 Z" fill="none" stroke="#F472B6" stroke-width="1.2" stroke-linejoin="round" opacity="0.75"/>
+  <path d="M 878,12.0 Q 879.3,16.7 884.0,18 Q 879.3,19.3 878,24.0 Q 876.7,19.3 872.0,18 Q 876.7,16.7 878,12.0 Z" fill="none" stroke="#F472B6" stroke-width="1.2" stroke-linejoin="round" opacity="0.75"/>
+
+  <!-- Center Bloom Cluster -->
+  <circle cx="328" cy="18" r="2.1" fill="#3F3F48"/>
+  <circle cx="342" cy="18" r="2.6" fill="#F472B6"/>
+  <g transform="translate(368,17.5) rotate(-12) scale(0.68)"><path d="M 0,-3.8 C -2.2,-9.2 -10.5,-8.6 -10.5,-1.6 C -10.5,4.8 -3.6,8.4 0,11.6 C 3.6,8.4 10.5,4.8 10.5,-1.6 C 10.5,-8.6 2.2,-9.2 0,-3.8 Z" fill="#0B0B0F" stroke="#FF2E93" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <path d="M 398,8.0 Q 400.2,15.8 408.0,18 Q 400.2,20.2 398,28.0 Q 395.8,20.2 388.0,18 Q 395.8,15.8 398,8.0 Z" fill="#0B0B0F" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round"/>
+  <g transform="translate(424,17.5) rotate(-6) scale(0.58)"><path d="M 0,-3.8 C -2.2,-9.2 -10.5,-8.6 -10.5,-1.6 C -10.5,4.8 -3.6,8.4 0,11.6 C 3.6,8.4 10.5,4.8 10.5,-1.6 C 10.5,-8.6 2.2,-9.2 0,-3.8 Z" fill="#0B0B0F" stroke="#F472B6" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+
+  <!-- Center Hollow Heart Emblem -->
+  <circle cx="450" cy="18" r="14" fill="#0B0B0F" stroke="#FF2E93" stroke-width="1.6"/>
+  <g transform="translate(450,17) rotate(0) scale(0.86)"><path d="M 0,-3.8 C -2.2,-9.2 -10.5,-8.6 -10.5,-1.6 C -10.5,4.8 -3.6,8.4 0,11.6 C 3.6,8.4 10.5,4.8 10.5,-1.6 C 10.5,-8.6 2.2,-9.2 0,-3.8 Z" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></g>
+
+  <!-- Right Mirror Cluster -->
+  <g transform="translate(476,17.5) rotate(6) scale(0.58)"><path d="M 0,-3.8 C -2.2,-9.2 -10.5,-8.6 -10.5,-1.6 C -10.5,4.8 -3.6,8.4 0,11.6 C 3.6,8.4 10.5,4.8 10.5,-1.6 C 10.5,-8.6 2.2,-9.2 0,-3.8 Z" fill="#0B0B0F" stroke="#F472B6" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <path d="M 502,8.0 Q 504.2,15.8 512.0,18 Q 504.2,20.2 502,28.0 Q 499.8,20.2 492.0,18 Q 499.8,15.8 502,8.0 Z" fill="#FF2E93"/>
+  <g transform="translate(532,17.5) rotate(12) scale(0.68)"><path d="M 0,-3.8 C -2.2,-9.2 -10.5,-8.6 -10.5,-1.6 C -10.5,4.8 -3.6,8.4 0,11.6 C 3.6,8.4 10.5,4.8 10.5,-1.6 C 10.5,-8.6 2.2,-9.2 0,-3.8 Z" fill="#0B0B0F" stroke="#FFFFFF" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <circle cx="558" cy="18" r="2.6" fill="#F472B6"/>
+  <circle cx="572" cy="18" r="2.1" fill="#3F3F48"/>
+</svg>

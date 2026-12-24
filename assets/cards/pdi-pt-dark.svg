@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="178" viewBox="0 0 430 178">
+  <defs>
+    <linearGradient id="cbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E0E13"/>
+      <stop offset="100%" stop-color="#15151C"/>
+    </linearGradient>
+    <clipPath id="cc"><rect x="1" y="1" width="428" height="176" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#cc)">
+    <rect width="430" height="178" fill="url(#cbg)"/>
+    <path d="M 295,178 C 345,148 378,108 430,84 L 430,178 Z" fill="#A1A1AA" opacity="0.06"/><path d="M 318,178 C 362,152 392,122 430,104" fill="none" stroke="#A1A1AA" stroke-width="1.3" opacity="0.32"/>
+    <!-- Left Vertical Accent Pill -->
+    <rect x="0" y="22" width="4.5" height="44" rx="2.25" fill="#A1A1AA"/>
+
+    <!-- Header Row -->
+    <path d="M 26,28.5 Q 27.6,34.4 33.5,36 Q 27.6,37.6 26,43.5 Q 24.4,37.6 18.5,36 Q 24.4,34.4 26,28.5 Z" fill="none" stroke="#A1A1AA" stroke-width="1.4" stroke-linejoin="round"/>
+    <text x="41" y="40" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="800" fill="#FFFFFF">PDI Blackjack &amp; Muro 3D</text>
+    <text x="20" y="61" font-family="'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.8" fill="#F9A8D4">Computação Cognitiva · Visão Clássica</text>
+
+    <!-- Status Pill -->
+    <rect x="286" y="22" width="126" height="22" rx="11" fill="#1D1D26" stroke="#A1A1AA" stroke-width="0.9"/>
+    <text x="349.0" y="36.2" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="800" fill="#FFFFFF">&gt;30 FPS · SEM DL</text>
+
+    <!-- Crisp Divider Hairline -->
+    <line x1="20" y1="73" x2="410" y2="73" stroke="#262632" stroke-width="1"/>
+
+    <!-- Description (Large enough for mobile readability!) -->
+    <text x="20" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.6" fill="#E4E4E7">Arbitragem determinística de cartas em 1080p sem Deep</text>
+    <text x="20" y="116" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.6" fill="#A1A1AA">Learning (HSV/morfologia) + jogo interativo via webcam.</text>
+
+    <!-- Stack Pills + CTA/Motif -->
+    <rect x="20" y="138" width="57" height="23" rx="11.5" fill="#1D1D26" stroke="#A1A1AA" stroke-width="0.9"/><text x="48.5" y="153" text-anchor="middle" font-family="'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.2" fill="#FFFFFF">OpenCV</text><rect x="84" y="138" width="90" height="23" rx="11.5" fill="#1D1D26" stroke="#333342" stroke-width="0.9"/><text x="129.0" y="153" text-anchor="middle" font-family="'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.2" fill="#E4E4E7">NumPy · HSV</text><rect x="181" y="138" width="57" height="23" rx="11.5" fill="#1D1D26" stroke="#333342" stroke-width="0.9"/><text x="209.5" y="153" text-anchor="middle" font-family="'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.2" fill="#E4E4E7">Python</text>
+    <rect x="342" y="138" width="68" height="23" rx="11.5" fill="#A1A1AA" opacity="0.14" stroke="#A1A1AA" stroke-width="1"/><text x="376.0" y="153" text-anchor="middle" font-family="'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.2" font-weight="700" fill="#FFFFFF">↗ GitHub</text>
+  </g>
+  <rect x="1" y="1" width="428" height="176" rx="16" fill="none" stroke="#272732" stroke-width="1.25"/>
+</svg>

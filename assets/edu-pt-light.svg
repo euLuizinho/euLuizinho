@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="204" viewBox="0 0 900 204">
+  <defs>
+    <linearGradient id="edBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F8F8FB"/>
+      <stop offset="100%" stop-color="#F0F0F5"/>
+    </linearGradient>
+    <linearGradient id="tlGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#111115" stop-opacity="0.35"/>
+      <stop offset="35%" stop-color="#111115"/>
+      <stop offset="62%" stop-color="#FF2E93"/>
+      <stop offset="100%" stop-color="#F9A8D4"/>
+    </linearGradient>
+    <clipPath id="edClip"><rect x="1" y="1" width="898" height="202" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#edClip)">
+    <rect width="900" height="204" fill="url(#edBg)"/>
+    <!-- Subtle Right Bloom Arc -->
+    <path d="M 640,204 C 745,142 815,172 900,96 L 900,204 Z" fill="#FF2E93" opacity="0.09"/>
+    <path d="M 690,204 C 775,156 840,178 900,126" fill="none" stroke="#F472B6" stroke-width="1.6" opacity="0.45"/>
+    <g fill="#FF2E93" opacity="0.38"><circle cx="808.0" cy="16.0" r="2.00"/><circle cx="822.0" cy="16.0" r="1.89"/><circle cx="836.0" cy="16.0" r="1.78"/><circle cx="850.0" cy="16.0" r="1.66"/><circle cx="814.3" cy="28.0" r="1.73"/><circle cx="828.3" cy="28.0" r="1.62"/><circle cx="842.3" cy="28.0" r="1.51"/><circle cx="856.3" cy="28.0" r="1.40"/></g>
+
+    <!-- Top Timeline Track (Horizontal Metro Progression) -->
+    <line x1="36" y1="42" x2="864" y2="42" stroke="#E4E4EE" stroke-width="4" stroke-linecap="round"/>
+    <line x1="56" y1="42" x2="820" y2="42" stroke="url(#tlGrad)" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="418" y1="42" x2="486" y2="42" stroke="#FF2E93" stroke-width="3.2" stroke-dasharray="5 5"/>
+
+    <!-- Milestone 1 Node: ETEC (2019-2021) -->
+    <circle cx="56" cy="42" r="15" fill="#FFFFFF" stroke="#111115" stroke-width="1.8"/>
+    <g transform="translate(56,41) rotate(-8) scale(0.72)"><path d="M 0,-3.8 C -2.2,-9.2 -10.5,-8.6 -10.5,-1.6 C -10.5,4.8 -3.6,8.4 0,11.6 C 3.6,8.4 10.5,4.8 10.5,-1.6 C 10.5,-8.6 2.2,-9.2 0,-3.8 Z" fill="none" stroke="#111115" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <rect x="82" y="30" width="184" height="24" rx="12" fill="#111115"/>
+    <text x="174" y="45.5" text-anchor="middle" font-family="'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10" font-weight="700" fill="#FFFFFF">2019 — 2021 · CONCLUÍDO</text>
+
+    <!-- Milestone 1 Content -->
+    <text x="42" y="88" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#09090B">ETEC Parque Belém</text>
+    <text x="42" y="109" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#52525B">Técnico em Informática para Internet</text>
+    <text x="42" y="138" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.2" fill="#27272A"><tspan fill="#111115" font-weight="700">♡</tspan>  4.440h totais (1.440h técnicas + 120h TCC CyberSides)</text>
+    <text x="42" y="162" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.2" fill="#52525B"><tspan fill="#FF2E93" font-weight="700">✦</tspan>  Base contínua desde 2019: lógica, web, redes &amp; SQL</text>
+
+    <!-- Vertical Soft Separator -->
+    <line x1="452" y1="74" x2="452" y2="176" stroke="#E4E4EE" stroke-width="1.2" stroke-dasharray="3 4"/>
+
+    <!-- Milestone 2 Node: FIAP (2023-2027) -->
+    <circle cx="492" cy="42" r="16" fill="#FF2E93" opacity="0.22"/>
+    <circle cx="492" cy="42" r="13" fill="#FFFFFF" stroke="#FF2E93" stroke-width="2.0"/>
+    <path d="M 492,33.5 Q 493.9,40.1 500.5,42 Q 493.9,43.9 492,50.5 Q 490.1,43.9 483.5,42 Q 490.1,40.1 492,33.5 Z" fill="#FF2E93"/>
+    <rect x="518" y="30" width="224" height="24" rx="12" fill="#FF2E93"/>
+    <text x="630" y="45.5" text-anchor="middle" font-family="'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10" font-weight="700" fill="#FFFFFF">2023 — JUL/2027 · EM ANDAMENTO</text>
+
+    <!-- Milestone 2 Content -->
+    <text x="478" y="88" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#09090B">FIAP · Sistemas de Informação</text>
+    <text x="478" y="109" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#D61B76">Bacharelado · Turma SIZ · São Paulo</text>
+    <text x="478" y="138" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.2" fill="#27272A"><tspan fill="#FF2E93" font-weight="700">✦</tspan>  Premiado GS 2026.1 (80+) · Nota 100/100 em iOS Swift</text>
+    <text x="478" y="162" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.2" fill="#52525B"><tspan fill="#D61B76" font-weight="700">♡</tspan>  Entregas solo: AWS Cloud Serverless, DW &amp; YOLOv8</text>
+
+    <!-- End Arrow / Sparkle on Track -->
+    <path d="M 836,34.5 Q 837.6,40.4 843.5,42 Q 837.6,43.6 836,49.5 Q 834.4,43.6 828.5,42 Q 834.4,40.4 836,34.5 Z" fill="none" stroke="#FF2E93" stroke-width="1.4" stroke-linejoin="round"/>
+    <g transform="translate(862,166) rotate(12) scale(0.88)" opacity="0.82"><path d="M 0,-3.8 C -2.2,-9.2 -10.5,-8.6 -10.5,-1.6 C -10.5,4.8 -3.6,8.4 0,11.6 C 3.6,8.4 10.5,4.8 10.5,-1.6 C 10.5,-8.6 2.2,-9.2 0,-3.8 Z" fill="none" stroke="#FF2E93" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <path d="M 828,167.0 Q 829.5,172.5 835.0,174 Q 829.5,175.5 828,181.0 Q 826.5,175.5 821.0,174 Q 826.5,172.5 828,167.0 Z" fill="none" stroke="#111115" stroke-width="1.25" stroke-linejoin="round" opacity="0.7"/>
+  </g>
+  <rect x="1" y="1" width="898" height="202" rx="18" fill="none" stroke="#E2E2EC" stroke-width="1.3"/>
+</svg>

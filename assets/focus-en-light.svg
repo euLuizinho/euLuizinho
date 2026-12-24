@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110">
+  <defs>
+    <linearGradient id="fsBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#F7F7FA"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="fsArc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2E93"/>
+      <stop offset="35%" stop-color="#111115"/>
+      <stop offset="70%" stop-color="#F472B6"/>
+      <stop offset="100%" stop-color="#A1A1AA"/>
+    </linearGradient>
+    <clipPath id="fsClip"><rect x="1" y="1" width="898" height="108" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#fsClip)">
+    <rect width="900" height="110" fill="url(#fsBg)"/>
+    <!-- Subtle Flowing Metro Arc Connecting All 4 Pillars -->
+    <path d="M 0,48 C 180,14 320,58 450,34 C 580,10 730,56 900,26" fill="none" stroke="url(#fsArc)" stroke-width="3" opacity="0.65"/>
+    <path d="M 0,58 C 200,28 340,68 480,44 C 610,22 760,64 900,38" fill="none" stroke="#FF2E93" stroke-width="1" opacity="0.28"/>
+    <!-- Decorative Tiny Stars Along Connector -->
+    <path d="M 226,30.5 Q 227.2,34.8 231.5,36 Q 227.2,37.2 226,41.5 Q 224.8,37.2 220.5,36 Q 224.8,34.8 226,30.5 Z" fill="#FF2E93" opacity="0.8"/>
+    <path d="M 450,27.5 Q 451.4,32.6 456.5,34 Q 451.4,35.4 450,40.5 Q 448.6,35.4 443.5,34 Q 448.6,32.6 450,27.5 Z" fill="none" stroke="#111115" stroke-width="1.2" stroke-linejoin="round" opacity="0.75"/>
+    <path d="M 674,30.5 Q 675.2,34.8 679.5,36 Q 675.2,37.2 674,41.5 Q 672.8,37.2 668.5,36 Q 672.8,34.8 674,30.5 Z" fill="#F472B6" opacity="0.85"/>
+    
+    <g>
+      <circle cx="115" cy="36" r="19" fill="#FFFFFF" stroke="#FF2E93" stroke-width="1.6"/>
+      <g transform="translate(115,35) rotate(-8) scale(0.72)"><path d="M 0,-3.8 C -2.2,-9.2 -10.5,-8.6 -10.5,-1.6 C -10.5,4.8 -3.6,8.4 0,11.6 C 3.6,8.4 10.5,4.8 10.5,-1.6 C 10.5,-8.6 2.2,-9.2 0,-3.8 Z" fill="none" stroke="#FF2E93" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/></g>
+      <text x="115" y="74" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#09090B">Applied AI</text>
+      <text x="115" y="92" text-anchor="middle" font-family="'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.2" fill="#52525B">Prompts · Azure · YOLOv8</text>
+    </g>
+    <g>
+      <circle cx="338" cy="36" r="19" fill="#FFFFFF" stroke="#111115" stroke-width="1.6"/>
+      <path d="M 338,27.0 Q 340.0,34.0 347.0,36 Q 340.0,38.0 338,45.0 Q 336.0,38.0 329.0,36 Q 336.0,34.0 338,27.0 Z" fill="#111115"/>
+      <text x="338" y="74" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#09090B">Tech Product</text>
+      <text x="338" y="92" text-anchor="middle" font-family="'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.2" fill="#52525B">Discovery · SWOT · Mermaid</text>
+    </g>
+    <g>
+      <circle cx="562" cy="36" r="19" fill="#FFFFFF" stroke="#F472B6" stroke-width="1.6"/>
+      <path d="M 562,27.0 Q 564.0,34.0 571.0,36 Q 564.0,38.0 562,45.0 Q 560.0,38.0 553.0,36 Q 560.0,34.0 562,27.0 Z" fill="none" stroke="#F472B6" stroke-width="1.5" stroke-linejoin="round"/>
+      <text x="562" y="74" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#09090B">Data &amp; BI</text>
+      <text x="562" y="92" text-anchor="middle" font-family="'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.2" fill="#52525B">Star Schema · SQL · Power BI</text>
+    </g>
+    <g>
+      <circle cx="785" cy="36" r="19" fill="#FFFFFF" stroke="#71717A" stroke-width="1.6"/>
+      <g transform="translate(785,35) rotate(-8) scale(0.72)"><path d="M 0,-3.8 C -2.2,-9.2 -10.5,-8.6 -10.5,-1.6 C -10.5,4.8 -3.6,8.4 0,11.6 C 3.6,8.4 10.5,4.8 10.5,-1.6 C 10.5,-8.6 2.2,-9.2 0,-3.8 Z" fill="none" stroke="#71717A" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/></g>
+      <text x="785" y="74" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#09090B">Cloud Ops</text>
+      <text x="785" y="92" text-anchor="middle" font-family="'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.2" fill="#52525B">AWS · Linux · SSH · Docker</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="898" height="108" rx="16" fill="none" stroke="#E2E2EC" stroke-width="1.2"/>
+</svg>
